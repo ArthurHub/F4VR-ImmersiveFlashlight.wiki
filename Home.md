@@ -1,5 +1,7 @@
 A VR-first replacement for the Pip-Boy flashlight supporting in-hand, head-mounted, and weapon-mounted use. Each mode is independently configurable, providing precise control over beam intensity, distance, spread, color, and gobo. Location switching is physical and immersive, with sensible, context-aware restrictions. All configuration is performed in-game and applied live, with no reloads, restarts, or re-installs required.
 
+Explore the wasteland at night with a powerful, long-range flashlight for visibility at a distance, then switch to a soft, wide head-mounted beam for close-quarters exploration and looting.
+
 
 ## Usage
 
