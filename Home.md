@@ -69,6 +69,14 @@ A VR-first replacement for the Pip-Boy flashlight supporting in-hand, head-mount
 GitHub: [ArthurHub/F4VR-ImmersiveFlashlight](https://github.com/ArthurHub/F4VR-ImmersiveFlashlight)
 
 
+## Support
+
+If you like my work, consider helping out.
+
+[![become a patron](https://theartofdev.wordpress.com/wp-content/uploads/2025/06/become_a_patron_button.png)](https://patreon.com/theartofdev)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G61G72WH)
+
 ## Credits / Thanks
 
 This mod is built on the work of the Fallout VR modding community and public code.
