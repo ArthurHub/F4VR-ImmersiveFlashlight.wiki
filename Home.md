@@ -58,7 +58,7 @@ Explore the wasteland at night with a powerful, long-range flashlight for visibi
 
 
 ## Incompatibilities
-* **FRIK v76 and below**: must manually disable the FRIK flashlight in `FRIK.ini` (`bRemoveFlashlight`).
+* **FRIK v76 and below**: no config UI and must manually disable the FRIK flashlight in `FRIK.ini` (`bRemoveFlashlight`).
 * Other flashlight mods: TBD.
 
 
