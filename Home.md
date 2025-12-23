@@ -1,63 +1,78 @@
-A highly versatile and configurable Pip-Boy flashlight replacement mod that allows the player to hold the flashlight in hand, attach it to the head, or mount it on a weapon, with separate per-mode settings for beam intensity, distance, spread, color, and gobo.
+A VR-first replacement for the Pip-Boy flashlight supporting in-hand, head-mounted, and weapon-mounted use. Each mode is independently configurable, providing precise control over beam intensity, distance, spread, color, and gobo. Location switching is physical and immersive, with sensible, context-aware restrictions. All configuration is performed in-game and applied live, with no reloads, restarts, or re-installs required.
 
 
 ## Usage
-* Long-press offhand trigger to turn flashlight on/off (default F4VR).
-* Bring hand close to head or other hand and press grab to switch flashlight location.
-* Configure via FRIK configuration UI (hold both thumbsticks for 2 seconds).
 
-
-## Features:
-* Multiple flashlight modes: 
-  * In-hand flashlight - held in player right or left hand as a stick flashlight directed by player hands.
-  * Head-mounted flashlight - headlamp on player head following player head direction.
-  * Weapon-mounted flashlight - attached to a non-melee weapon and following weapon direction in two-handed mode.
-* Switch flashlight between head and hands by grabbing when close to head or other hand.
-* Configurable flashlight beam: 
-  * Intensity - how bright the beam is
-  * Distance - how far object from the player are illuminated
-  * Spread - how wide the field of view of the beam is
-  * Color - the RBG color of the beam
-  * Gobo - the pattern of the beam light
-* Configuration is per flashlight mode allowing distinct flashlight type.
-* In-game and live configuration of flashlight beam via simple UI.
-* Immersive auto switch primary hand from in-hand flashlight to weapon mounted when weapon equipped, switch flashlight hand on melee weapon.
-
-
-## Planned Features:
-* Show Actual flashlight in player hand.
-* Restrict head-mounted only to specific headgear (helmets).
-* Restrict weapon mounted only if weapon has flashlight attachment (integrate with other mods).
-* TBD.
-
-
-## Installation:
-* Requirements: 
-  * [F4SEVR](https://f4se.silverlock.org/)
-  * [VR Address Library](https://www.nexusmods.com/fallout4/mods/64879)﻿
-  * [FRIK v77](https://www.nexusmods.com/fallout4/mods/53464)﻿ and above
-* Install as normal through your mod manager or extract into "data" folder.
-* There is no esp and load order is unimportant.
-
-
-## Incompatibilities:
-* FRIK v76 and below: need to disable FRIK flashlight manually in FRIK.ini (bRemoveFlashlight)
-* Other flashlight mods? (TBD)
-
-
-## Mod Recommendations:
-* [Comfort Swim VR](https://www.nexusmods.com/fallout4/mods/94647) - Fixes the terrible swimming mechanic.﻿
-* [Virtual Holsters](https://www.nexusmods.com/fallout4/mods/51224)﻿ - Realistic holstering and sheathing to the body.
+* **Toggle flashlight**: Long-press the off-hand trigger (default F4VR behavior).
+* **Switch flashlight location**: Bring your hand close to your head or your other hand until haptic feedback is felt, then press grab.
+* **Configure settings**: Open via FRIK configuration UI (hold both thumbsticks for 2 seconds).
 
 
 
-## Source Code:
+## Features
+
+### Flashlight Modes
+
+* **In-hand flashlight**: Held in the player’s left or right hand, behaving like a handheld flashlight directed by hand movement.
+* **Head-mounted flashlight (cap lamp)**: Mounted on the player’s head and following head orientation.
+* **Weapon-mounted flashlight**: Attached to non-melee weapons and aligned with weapon direction, including two-handed grip support.
+
+### Beam Customization
+* Live, in-game tuning via a simple UI.
+* Per-mode configuration allowing each flashlight type to behave differently:
+
+  * **Intensity** – brightness of the beam.
+  * **Distance** – effective illumination range.
+  * **Spread** – beam field of view.
+  * **Color** – RGB beam color.
+  * **Gobo** – beam texture / pattern.
+
+### Immersion & Behavior
+* Physical switching between head, hand, and weapon locations.
+* Automatic switching:
+  * Primary hand to weapon-mounted when non-melee weapon is equipped.
+  * Primary hand to offhand switches automatically when using melee weapons.
+
+
+## Planned Features
+
+* Visible physical flashlight model in the player’s hand.
+* Restrict head-mounted mode to specific headgear (helmets).
+* Restrict weapon-mounted mode to weapons with flashlight attachments (integration with other mods).
+
+
+
+
+## Installation
+
+### Requirements
+* [F4SEVR](https://f4se.silverlock.org/)
+* [VR Address Library](https://www.nexusmods.com/fallout4/mods/64879)
+* [FRIK v77+](https://www.nexusmods.com/fallout4/mods/53464)
+
+### Steps
+* Install via your mod manager, or extract directly into the `Data` folder.
+* No ESP file; load order does not matter.
+
+
+## Incompatibilities
+* **FRIK v76 and below**: must manually disable the FRIK flashlight in `FRIK.ini` (`bRemoveFlashlight`).
+* Other flashlight mods: TBD.
+
+
+## Mod Recommendations
+* [Comfort Swim VR](https://www.nexusmods.com/fallout4/mods/94647) — Improves Fallout 4 VR swimming mechanics.
+* [Virtual Holsters](https://www.nexusmods.com/fallout4/mods/51224) — Realistic body-based holstering.
+
+
+## Source Code
 GitHub: [ArthurHub/F4VR-ImmersiveFlashlight](https://github.com/ArthurHub/F4VR-ImmersiveFlashlight)
 
 
-## Credits / Thanks:
-* Modding is built on the community. I couldn't do it without people public code.
-* Ryan-rsm-McKenzie-alandtse and other [CommonLib](https://github.com/alandtse/CommonLibVR/tree/vr) contributors.
-* RollingRock-alandtse-shizof-CylonSurfer for open source mods like FRIK, VirtualHolsters, etc. to learn and adopt code from.
-* CylonSurfer for implementation of flashlight head/hand switch in FRIK for inspiration.
-* Other flashlight mods, like [Pip-Boy Flashlight](https://www.nexusmods.com/fallout4/mods/10840)﻿, I took inspiration from.
+## Credits / Thanks
+
+This mod is built on the work of the Fallout VR modding community and public code.
+* Ryan, rsm, McKenzie, alandtse, and other *[CommonLibVR](https://github.com/alandtse/CommonLibVR/tree/vr)* contributors.
+* RollingRock, alandtse, shizof, and CylonSurfer for open-source mods such as FRIK and Virtual Holsters.
+* CylonSurfer for the original flashlight head/hand switching implementation in FRIK, which served as inspiration.
+* Existing flashlight mods, including *[Pip-Boy Flashlight](https://www.nexusmods.com/fallout4/mods/10840)*, for design inspiration.
